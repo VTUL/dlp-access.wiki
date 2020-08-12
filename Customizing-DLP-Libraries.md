@@ -10,4 +10,4 @@ Please provide:
 -Alternative text for the image
 
 Examples:
-![Example of cover image](wiki/images/swvaHome2_crop.png)
+![Example of cover image](images/swvaHome2_crop.png)
