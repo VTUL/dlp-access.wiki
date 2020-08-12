@@ -1,4 +1,3 @@
-# Customizing DLP Libraries
 ## Library Homepage
 ### Title
 The title is displayed over the cover image.  It should probably be no longer than 40 characters.  See the Cover Image section to see title examples.
