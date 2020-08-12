@@ -10,3 +10,4 @@ Please provide:
 -Alternative text for the image
 
 Examples:
+![Example of cover image](https://github.com/VTUL/dlp-access.wiki.git/images/swvaHome2_crop.png)
