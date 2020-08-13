@@ -11,3 +11,16 @@ Please provide:
 
 Examples:
 ![Example of cover image](images/swvaHome2_crop.png)
+![Example of solid color cover image](images/swvaHome3_crop.png)
+
+### Homepage statement
+The statement is a mandatory element and is intended to provide a brief introduction to the collection on the homepage. An optional heading can appear above the statement. If no heading is provided, then only the statement will appear.
+
+Please provide:
+
+-Statement text
+-Heading text (optional)
+
+Examples:
+![Example of statement without heading](images/homeStatement1.png)
+![Example of statement with heading](images/homeStatement2.png)
