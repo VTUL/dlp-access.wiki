@@ -6,8 +6,8 @@ This is a mandatory element whose purpose is to create a visually engaging homep
 
 Please provide:
 
-*An image file (JPEG or PNG), max size 600 KB. *Please name this file "cover_image"*.
-*Alternative text for the image
+* An image file (JPEG or PNG), max size 600 KB. *Please name this file "cover_image"*.
+* Alternative text for the image
 
 Examples:
 ![Example of cover image](images/swvaHome2_crop.png)
@@ -18,8 +18,8 @@ The statement is a mandatory element and is intended to provide a brief introduc
 
 Please provide:
 
-*Statement text
-*Heading text (optional)
+* Statement text
+* Heading text (optional)
 
 Examples:
 ![Example of statement without heading](images/homeStatement1.png)
@@ -30,10 +30,10 @@ This optional section highlights 12 items from the digital library. Each block i
 
 Please provide (for each item):
 
-*An image file (JPEG or PNG), max size 600 KB. *Please name each file "featured_item1", "featured_item2", etc.*
-*Alternative text for the image
-*Title for the item
-*Link to item on the production site (i.e. https://iawa.lib.vt.edu/archive/4610h699)
+* An image file (JPEG or PNG), max size 600 KB. *Please name each file "featured_item1", "featured_item2", etc.*
+* Alternative text for the image
+* Title for the item
+* Link to item on the production site (i.e. https://iawa.lib.vt.edu/archive/4610h699)
 
 Example:
 ![Example of featured items section](images/featuredItems.png)
@@ -43,10 +43,10 @@ The multimedia section is optional and provides a space to highlight related vid
 
 Please provide:
 
-*Heading text
-*Statement text
-*iframe embed code (i.e. <iframe src=\"https://www.youtube.com/embed/8fswmAtvCqI\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>) *Note, please remove any dimensions from the iframe code if they are automatically generated.
-*Link URL (for button)
+* Heading text
+* Statement text
+* iframe embed code (i.e. <iframe src=\"https://www.youtube.com/embed/8fswmAtvCqI\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>) *Note, please remove any dimensions from the iframe code if they are automatically generated.
+* Link URL (for button)
 
 Example:
 ![Example of multimedia section](images/multimediaSection.png)
@@ -56,9 +56,9 @@ This optional section acknowledges affiliated sponsors or collaborating entities
 
 Please provide:
 
-*An image file (JPEG or PNG), max size 600 KB. *Please name each file "sponsor1", "sponsor2", etc.*
-*Alternative text for the image
-*Link URL for the organization's website
+* An image file (JPEG or PNG), max size 600 KB. *Please name each file "sponsor1", "sponsor2", etc.*
+* Alternative text for the image
+* Link URL for the organization's website
 
 Example:
 ![Example of sponsors section](images/sponsors.png)
@@ -68,11 +68,11 @@ This optional section is used to highlight four categories of items within the c
 
 Please provide (for each category):
 
-*An image file (JPEG or PNG), max size 600 KB. *Please name each file "highlight1", "highlight2", etc.*
-*Caption text for the block
-*Search terms
-*Filter
-*Number of items that the search returns
+* An image file (JPEG or PNG), max size 600 KB. *Please name each file "highlight1", "highlight2", etc.*
+* Caption text for the block
+* Search terms
+* Filter
+* Number of items that the search returns
 
 Example:
 ![Example of collection highlights section](images/collectionHighlights.png)
@@ -82,7 +82,7 @@ Each digital library has the option to define a highlight color for the site. To
 
 Please provide:
 
-*Hexadecimal code for the color (i.e. #861f41)
+* Hexadecimal code for the color (i.e. #861f41)
 
 Examples:
 ![Example of words and icons with custom site color](images/siteColor1.png)
