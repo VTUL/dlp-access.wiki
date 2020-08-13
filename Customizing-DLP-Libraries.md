@@ -6,7 +6,7 @@ This is a mandatory element whose purpose is to create a visually engaging homep
 
 Please provide:
 
--An image file (JPEG or PNG), max size 600 KB. *Please name this file "cover_image".
+-An image file (JPEG or PNG), max size 600 KB. *Please name this file "cover_image"*.
 -Alternative text for the image
 
 Examples:
@@ -24,3 +24,79 @@ Please provide:
 Examples:
 ![Example of statement without heading](images/homeStatement1.png)
 ![Example of statement with heading](images/homeStatement2.png)
+
+### Featured Items
+This optional section highlights 12 items from the digital library. Each block in the section will display the item's image and the first four lines of text from the title which fit in the block. Longer titles will be automatically truncated with an ellipses.
+
+Please provide (for each item):
+
+-An image file (JPEG or PNG), max size 600 KB. *Please name each file "featured_item1", "featured_item2", etc.*
+-Alternative text for the image
+-Title for the item
+-Link to item on the production site (i.e. https://iawa.lib.vt.edu/archive/4610h699)
+
+Example:
+![Example of featured items section](images/featuredItems.png)
+
+### Multimedia section
+The multimedia section is optional and provides a space to highlight related video content.
+
+Please provide:
+
+-Heading text
+-Statement text
+-iframe embed code (i.e. <iframe src=\"https://www.youtube.com/embed/8fswmAtvCqI\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>) *Note, please remove any dimensions from the iframe code if they are automatically generated.
+-Link URL (for button)
+
+Example:
+![Example of multimedia section](images/multimediaSection.png)
+
+### Sponsors
+This optional section acknowledges affiliated sponsors or collaborating entities by displaying their logos. There is currently no limit for the number of sponsor logos this section can display.
+
+Please provide:
+
+-An image file (JPEG or PNG), max size 600 KB. *Please name each file "sponsor1", "sponsor2", etc.*
+-Alternative text for the image
+-Link URL for the organization's website
+
+Example:
+![Example of sponsors section](images/sponsors.png)
+
+### Collection Highlights
+This optional section is used to highlight four categories of items within the collection. Categories consist of any group of items that can be obtained through a search of the collection using specific search terms and a search filter. For example, in the image provided below, the first category can be obtained by searching for "Travel sketches" with a filter of "type". The caption text for each block is configured separately from the search terms.
+
+Please provide (for each category):
+
+-An image file (JPEG or PNG), max size 600 KB. *Please name each file "highlight1", "highlight2", etc.*
+-Caption text for the block
+-Search terms
+-Filter
+-Number of items that the search returns
+
+Example:
+![Example of collection highlights section](images/collectionHighlights.png)
+
+### Site Color
+Each digital library has the option to define a highlight color for the site. To define a highlight color, please provide the hexadecimal code for the color. If no custom highlight color is defined, then the highlight color will default to maroon (#861f41). At this time only one highlight color per digital library is able to be applied.
+
+Please provide:
+
+-Hexadecimal code for the color (i.e. #861f41)
+
+Examples:
+![Example of words and icons with custom site color](images/siteColor1.png)
+![Example of words and icons default site color](images/siteColor2.png)
+
+## Ancillary Pages
+The DLP can host ancillary pages not central to digital collection access.  The general process is:
+
+1. Identify the pages and their titles that you'll need and communicate those to Digital Libraries
+2. Create an HTML page with the desired content
+3. Please name the html files using the following guidelines: 1.) The filename should match the title of the page, 2.) It should be written in all lowercase, 3.) Use a dash ( - ) to separate words. For example, people.html, get-involved.html, digital-preservation.html.
+4. Submit the HTML pages and images to the specified Github repository and directory pre-production branch
+5. Digital Libraries will regularly review and optionally merge the pre-production branch to production for deployment to the live site
+
+See this example of an [HTML include](https://github.com/VTUL/VTDLP-siteconfig/blob/dev/configs/html/iawa_about.html) and this example of the [resulting DLP page](https://iawa.lib.vt.edu/about). 
+
+Ancillary Page Editors will need to make a [4Help Request](https://www.google.com/url?q=https%3A%2F%2F4help.vt.edu%2Fsp%3Fid%3Dsc_category%26sys_id%3Dfbe7bac0dbf45bc01c1e86171b961973&sa=D&sntz=1&usg=AFQjCNFxYAVV-_CHHg5V3GFxyK7j7OwH2A) to be added to the [DLD-Stakeholders Github group](https://github.com/orgs/VTUL/teams/dld-stakeholders/).
