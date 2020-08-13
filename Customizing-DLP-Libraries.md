@@ -45,7 +45,7 @@ Please provide:
 
 * Heading text
 * Statement text
-* iframe embed code (i.e. <iframe src=\"https://www.youtube.com/embed/8fswmAtvCqI\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>) *Note, please remove any dimensions from the iframe code if they are automatically generated.
+* iframe embed code (i.e. <iframe src=\"https://www.youtube.com/embed/8fswmAtvCqI\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>) *Note, please remove any dimensions from the iframe code if they are automatically generated.*
 * Link URL (for button)
 
 Example:
