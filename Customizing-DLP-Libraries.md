@@ -100,3 +100,47 @@ The DLP can host ancillary pages not central to digital collection access.  The 
 See this example of an [HTML include](https://github.com/VTUL/VTDLP-siteconfig/blob/dev/configs/html/iawa_about.html) and this example of the [resulting DLP page](https://iawa.lib.vt.edu/about). 
 
 Ancillary Page Editors will need to make a [4Help Request](https://www.google.com/url?q=https%3A%2F%2F4help.vt.edu%2Fsp%3Fid%3Dsc_category%26sys_id%3Dfbe7bac0dbf45bc01c1e86171b961973&sa=D&sntz=1&usg=AFQjCNFxYAVV-_CHHg5V3GFxyK7j7OwH2A) to be added to the [DLD-Stakeholders Github group](https://github.com/orgs/VTUL/teams/dld-stakeholders/).
+
+### Acceptable Ancillary Page Content
+Ancillary pages are those that are not access pages for digital collections and items, but are closely related to the purpose of the Digital Library.  They should provide context about the Digital Library, its policies, or guidelines.  There are more appropriate platforms for staff pages, departmental pages, and the like, conversations about which are better directed to the [Web Strategy Committee](https://sites.google.com/a/vt.edu/university-libraries-intranet/committees-and-teams/web-strategy-team).
+
+### The following are the required ancillary pages:
+
+#### About Page
+This page displays information about the digital library.
+
+Please provide:
+
+* Text or HTML file *Please name this file "about.html".*
+
+#### Permissions Page
+This page displays information regarding the terms/permissions for usage of materials in the digital library. This section can also include optional downloadable materials, such as permission forms.
+
+Please provide:
+
+* Text or HTML file *Please name this file "terms.html".*
+* Link URL for download (optional)
+
+#### Contact Information
+This information will appear in a sidebar on both the About and Permissions pages and lets users know how they can contact someone about the digital library. Multiple contacts can be included.
+
+Please provide (for each contact):
+
+* Contact's title
+* Email
+* Group
+* Department
+* Street Address
+* City, State and Zip
+* Phone number
+
+## Domain Name
+Digital Libraries will require a domain name.  Some examples include iawa.lib.vt.edu (International Archive of Women in Architecture) and swva.lib.vt.edu (Southwest Virginia Digital Archives).  Domain names will need to be submitted to and approved by the [Web Strategy Committee](https://sites.google.com/a/vt.edu/university-libraries-intranet/committees-and-teams/web-strategy-team).
+
+## Customization Not Covered Herein
+The DLP aims to support reasonable and supportable customization while ensuring that the base template(s) remain manageable on an aggregate level so that each template may still inherit changes from the common template.  We welcome requests for further customization and will consider them based on the criteria in the following list.  Please note that these criteria also influence scheduling or work, but that scheduling is also influenced by other factors.
+
+### Criteria for Considering Additional Customization
+1. How widely used do we expect this customization to be?  The more widely adopted we can expect a feature to be, the more likely it is to be implemented.  We want our limited resources to be used to support the features with the greatest impact.
+1. How necessary is this feature to the user experience?  If a collection is dependent on specialized features that can't be replicated to a reasonable degree with existing functionality, it's more likely to be implemented.
+1. What is the difficulty of implementing and maintaining this customization?  Features that are easier to implement and maintain are more likely to be implemented.
