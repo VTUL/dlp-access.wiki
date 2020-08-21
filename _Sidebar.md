@@ -7,7 +7,7 @@
 
 * [Customizing DLP Libraries](Customizing-DLP-Libraries)
 
-## Metadata
+## [Metadata](Metadata)
 
 #### Metadata Application Profile
 * [What is VTDLP Metadata?](VTDLP-Metadata)
