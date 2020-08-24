@@ -2,6 +2,7 @@
 * [Getting started](https://github.com/VTUL/dlp-access/blob/dev/README.md)
 
 ## Deployment
+* [Getting started](https://github.com/VTUL/dlp-access#launching-the-app)
 
 ## Customization
 
