@@ -11,28 +11,34 @@
 | siteColor  |  String  || #c52a1d|
 | **`siteId`**  |  String |X| iawa   |
 | siteName  | String  |X|International Archive of Women in Architecture|
-| sitePages  | Map|  | Contains `about` and `terms` see [sitepages](#sitepages)  |
+| sitePages  | Map|  | Contains `about` and `terms`. see [sitepages](#sitepages)  |
 | siteTitle  |  String |X|  IAWA |
 
 ### sitePages
 1. `about`
 
-| Field | Type | Example | 
-| ------------- | ------------- | ------------- | 
-| component | String | AboutPage	 | 
-| data_url | String | about.html	 | 
-| local_url | String | 	/about	 | 
-| text | String | About	 | 
+| Field | Type |Required |  Example | 
+| ------------- | ------------- |  :----------:|------------- | 
+| component | String || AboutPage	 | 
+| data_url | String || about.html	 | 
+| local_url | String || 	/about	 | 
+| text | String |	 |About| 
 
 
 2. `terms` (Optional)
 
-| Field | Type | Example | 
-| ------------- | ------------- | ------------- | 
-| component | String | PermissionsPage	 | 
-| data_url | String | terms.html	 | 
-| local_url | String | 	/permissions	 | 
-| text | String | Permissions	 | 
+| Field | Type | Required | Example | 
+| ------------- | ------------- |  :----------:|------------- | 
+| component | String || PermissionsPage	 | 
+| data_url | String || terms.html	 | 
+| local_url | String || 	/permissions	 | 
+| text | String | |Permissions	 | 
+| assets | Map || See [assets](#assets)	 | 
+
+#### assets
+| Field | Type | Required | Example | 
+| ------------- | ------------- |  :----------:|------------- | 
+| download | String |X| https://digitalsc.lib.vt.edu/files/thumbnails/spec_forms/PubPermission.doc	 | 
 
 ## Examples
 * [Default DynamoDB JSON](default-ddb-json)
