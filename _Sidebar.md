@@ -13,8 +13,11 @@
 #### Metadata Application Profile
 * [What is VTDLP Metadata?](VTDLP-Metadata)
 * [VTDLP Metadata Elements](VTDLP-Metadata-Elements)
-* [GraphQL Format](GraphQL-format)
 * [Metadata in the DLP-access Application](Metadata-in-the-DLP-access-Application)
+  * [Site configuration](site-configuration)
+  * [Collection metadata](collection-metadata)
+  * [Archive metadata](archive-metadata)
+* [GraphQL Format](GraphQL-format)
 * [Custom Metadata Fields in Use](Custom-Metadata-Fields-in-Use)
 
 #### Metadata Workflows
