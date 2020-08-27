@@ -70,8 +70,7 @@
 | homeStatement | Map |X| see [homeStatement](#homeStatement) | 
 | sponsors | List || see [sponsors](#sponsors) | 
 | staticImage | Map |X| see [staticImage](#staticImage) | 
-| mediaSection | Map || see [mediaSection](#mediaSection) | 
-| statement | String || ```<div><h1>Virginia Tech Digital Library Platform</h1></div>``` | 
+| mediaSection | Map || see [mediaSection](#mediaSection) |
 
 
 #### collectionHighlights
