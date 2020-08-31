@@ -26,11 +26,12 @@
 * [Metadata Tools and Resources](Metadata-tools-and-resources)
 
 ## Groups / Permissions
-* Admin
-* SiteAdmin
-* Editor
-* General users
+* [Admin](Admin)
+* [SiteAdmin](SiteAdmin)
+* [Editor](Editor)
+* [General users](General-users)
 
 ## Images
 
 #### IIIF workflows
+* [Create IIIF tiles and manifests](https://github.com/vt-digital-libraries-platform/aws-batch-iiif-generator)
