@@ -25,6 +25,12 @@
 * [Workflow examples](Workflow-examples)
 * [Metadata Tools and Resources](Metadata-tools-and-resources)
 
+## Groups / Permissions
+* Admin
+* SiteAdmin
+* Editor
+* General users
+
 ## Images
 
 #### IIIF workflows
