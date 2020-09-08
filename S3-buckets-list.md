@@ -1,0 +1,1 @@
+Collectionmap: store collection tree structure json
