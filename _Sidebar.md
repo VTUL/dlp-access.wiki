@@ -31,6 +31,9 @@
 * [Editor](Editor)
 * [General users](General-users)
 
+## S3 Buckets
+* [Lists](S3-buckets-list)
+
 ## Images
 
 #### IIIF workflows
