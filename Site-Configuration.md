@@ -155,6 +155,15 @@
 | ------------- | ------------- |  :----------:|------------- | 
 | download | String |X| https://digitalsc.lib.vt.edu/files/thumbnails/spec_forms/PubPermission.doc	 | 
 
+### History
+| Field | Type |Required |  Example | 
+| ------------- | ------------- |  :----------:|------------- | 
+| field | String |X| 	 | 
+| userid | String |X| 	 | 
+| tid | String |X| record unique id | 
+| event | String |X| changed content	 | 
+
+
 ## Examples
 * [Default DynamoDB JSON](default-ddb-json)
 * [IAWA DynamoDB JSON](iawa-ddb-json)
