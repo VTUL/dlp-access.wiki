@@ -9,7 +9,7 @@
 | homePage  |  Map  |X| see [homePage](#homePage) |
 | searchPage  |  Map  |X| see [searchPage](#searchPage) |
 | siteColor  |  String  || #c52a1d|
-| **`siteId`**  |  String |X| iawa   |
+| **`siteId`**  |  String |X| Site unique id: iawa   |
 | siteName  | String  |X|International Archive of Women in Architecture|
 | sitePages  | Map|  | Contains `about` and `terms`. see [sitepages](#sitepages)  |
 | siteTitle  |  String |X|  IAWA |
