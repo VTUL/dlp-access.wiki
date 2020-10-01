@@ -84,7 +84,6 @@
 #### featuredItems
 | Field | Type |Required |  Example | 
 | ------------- | ------------- |  :----------:|------------- | 
-| altText | String |X| Melita Rodeck's Altar, church interior | 
 | cardTitle | String |X| Altar, church interior, n.d. Elevation (Ms1992-028)	 | 
 | link | String |X| https://iawa.lib.vt.edu/archive/4610h699	 | 
 | src | String |X| https://img.cloud.lib.vt.edu/sites/images/iawa/featured_item1.jpg | 
