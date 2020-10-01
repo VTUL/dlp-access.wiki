@@ -31,7 +31,6 @@ This optional section highlights 12 items from the digital library. Each block i
 Please provide (for each item):
 
 * An image file (JPEG or PNG), max size 600 KB. *Please name each file "featured_item1", "featured_item2", etc.*
-* Alternative text for the image
 * Title for the item
 * Link to item on the production site (i.e. https://iawa.lib.vt.edu/archive/4610h699)
 
