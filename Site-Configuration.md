@@ -15,14 +15,19 @@
 | siteTitle  |  String |X|  IAWA |
 
 ### browseCollections
-1. `filter`
+| Field | Type |Required |  Example | 
+| ------------- | ------------- |  :----------:|------------- | 
+| filter | Map |X| see [filter](#filter) | 
+| sort | List |X| see [sort](#sort)	 | 
+
+#### filter
 
     | Field | Type |Required |  Example | 
     | ------------- | ------------- |  :----------:|------------- | 
     | field | String |X| subject	 | 
     | values | List(String) |X| All	 | 
 
-2. `sort`
+#### sort
     | Field | Type |Required |  Example | 
     | ------------- | ------------- |  :----------:|------------- | 
     | direction | String |X| asc	 | 
