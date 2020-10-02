@@ -21,17 +21,16 @@
 | sort | List |X| see [sort](#sort)	 | 
 
 #### filter
-
-    | Field | Type |Required |  Example | 
-    | ------------- | ------------- |  :----------:|------------- | 
-    | field | String |X| subject	 | 
-    | values | List(String) |X| All	 | 
+| Field | Type |Required |  Example | 
+| ------------- | ------------- |  :----------:|------------- | 
+| field | String |X| subject	 | 
+| values | List(String) |X| All	 | 
 
 #### sort
-    | Field | Type |Required |  Example | 
-    | ------------- | ------------- |  :----------:|------------- | 
-    | direction | String |X| asc	 | 
-    | field | String |X| title	 |  
+| Field | Type |Required |  Example | 
+| ------------- | ------------- |  :----------:|------------- | 
+| direction | String |X| asc	 | 
+| field | String |X| title	 |  
 
 
 ### contact
