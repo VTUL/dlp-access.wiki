@@ -22,16 +22,12 @@
     | field | String |X| subject	 | 
     | values | List(String) |X| All	 | 
 
-2. `values`
+2. `sort`
     | Field | Type |Required |  Example | 
     | ------------- | ------------- |  :----------:|------------- | 
-    | sort | List(Map) |X| see [sort](#sort)	 | 
+    | direction | String |X| asc	 | 
+    | field | String |X| title	 |  
 
-#### sort
-| Field | Type |Required |  Example | 
-| ------------- | ------------- |  :----------:|------------- | 
-| direction | String |X| asc	 | 
-| field | String |X| title	 | 
 
 ### contact
 | Field | Type |Required |  Example | 
