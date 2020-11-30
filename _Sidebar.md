@@ -4,6 +4,8 @@
 ## Deployment
 * [Getting started](https://github.com/VTUL/dlp-access#launching-the-app)
 
+## Collection thumbnail
+
 ## Customization
 
 * [Customizing DLP Libraries](Customizing-DLP-Libraries)
