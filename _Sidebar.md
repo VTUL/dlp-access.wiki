@@ -5,6 +5,7 @@
 * [Getting started](https://github.com/VTUL/dlp-access#launching-the-app)
 
 ## Collection thumbnail
+* Suggested image pixel dimensions
 
 ## Customization
 
