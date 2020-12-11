@@ -1,0 +1,1 @@
+displayed attributes config
