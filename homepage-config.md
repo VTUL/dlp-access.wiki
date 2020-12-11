@@ -3,6 +3,7 @@ You can modify these homepage configurations:
 * Static Image
 * Featured Items
 * Sponsors
+* Collection Highlights
 
 Simply select `Edit` and modify these site pages configurations.
 
