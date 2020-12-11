@@ -7,10 +7,12 @@ Simply select `Edit` and modify these site pages configurations.
 * Static Image
 ![Static Image config](images/Static_image_config.png)
 
+* Featured Items
+![Static Image config](images/Featured_items_config.png)
 
-* Site Name
+
 * Site Title
+![Static Image config](images/Static_image_config.png)
 * Contacts
+![Static Image config](images/Static_image_config.png)
 
-
-![Site page config image](images/Site_page_config.png)
