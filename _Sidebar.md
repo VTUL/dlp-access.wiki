@@ -9,6 +9,7 @@
 
 ## Customization
 
+* [General Site Config](general-site-config)
 * [Customizing DLP Libraries](Customizing-DLP-Libraries)
 
 ## [Metadata](Metadata)
