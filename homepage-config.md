@@ -18,10 +18,6 @@ Simply select `Edit` and modify these site pages configurations.
 * Sponsors
 ![Sponsors config](images/Sponsors_config.png)
 
-
-
-
-
-* Contacts
-![Static Image config](images/Static_image_config.png)
+* Collection Highlights
+![Collection Highlights config](images/Collection_highlights_config.png)
 
