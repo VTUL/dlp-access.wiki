@@ -9,12 +9,12 @@
 
 ## Customization
 
-* [General Site Config](general-site-config)
-* [Site Pages Config](site-pages-config)
+* [General Site Configuration](general-site-config)
+* [Site Pages Configuration](site-pages-config)
 * [Upload Site Content](upload-site-content)
-* [Homepage Config](homepage-config)
-* [Search Facets Config](search-facets-config)
-* [Filter and Sort Config for Browse Collections Page](collection-sort-config)
+* [Homepage Configuration](homepage-config)
+* [Search Facets Configuration](search-facets-config)
+* [Filter and Sort Configuration for Browse Collections Page](collection-sort-config)
 * [Displayed Attributes](displayed-attributes-config)
 * [Homepage Media Section](homepage-media-config)
 * [Customizing DLP Libraries](Customizing-DLP-Libraries)
