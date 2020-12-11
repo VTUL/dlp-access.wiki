@@ -1,4 +1,3 @@
-# General site configuration
 You can modify these general site configuration:
 * Google Analytics ID
 * Site Color
