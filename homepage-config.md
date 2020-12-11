@@ -1,4 +1,9 @@
 You can modify these homepage configurations:
+* Homepage Statement
+* Static Image
+* Featured Items
+* Sponsors
+
 Simply select `Edit` and modify these site pages configurations.
 
 * Homepage Statement
@@ -8,11 +13,15 @@ Simply select `Edit` and modify these site pages configurations.
 ![Static Image config](images/Static_image_config.png)
 
 * Featured Items
-![Static Image config](images/Featured_items_config.png)
+![Featured Items config](images/Featured_items_config.png)
+
+* Sponsors
+![Sponsors config](images/Sponsors_config.png)
 
 
-* Site Title
-![Static Image config](images/Static_image_config.png)
+
+
+
 * Contacts
 ![Static Image config](images/Static_image_config.png)
 
