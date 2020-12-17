@@ -5,7 +5,7 @@
 * [Getting started](https://github.com/VTUL/dlp-access#launching-the-app)
 * [S3 Buckets Lists](S3-buckets-list)
 
-## [Image specification for Collection & Item]()
+## [Image specification for Collection & Item](Image-specification)
 * [Collection thumbnail](collection-pixel-dimensions)
 * Item thumbnail
 
