@@ -7,7 +7,7 @@
 ## Collection thumbnail
 * [Suggested image pixel dimensions](collection-pixel-dimensions)
 
-## [Customization]
+## [Customization](Customization)
 
 * [General Site Config](general-site-config)
 * [Site Pages Config](site-pages-config)
