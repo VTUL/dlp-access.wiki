@@ -3,9 +3,11 @@
 
 ## Deployment
 * [Getting started](https://github.com/VTUL/dlp-access#launching-the-app)
+* [S3 Buckets Lists](S3-buckets-list)
 
-## Collection thumbnail
-* [Suggested image pixel dimensions](collection-pixel-dimensions)
+## Image specification for Collection & Item
+* [Collection thumbnail](collection-pixel-dimensions)
+* Item thumbnail
 
 ## [Customization](Customization)
 
@@ -42,10 +44,6 @@
 * [Editor](Editor)
 * [General users](General-users)
 
-## S3 Buckets
-* [Lists](S3-buckets-list)
-
-## Images
-
-#### IIIF workflows
+## Image Derivatives
+#### IIIF generation workflows
 * [Create IIIF tiles and manifests](https://github.com/vt-digital-libraries-platform/aws-batch-iiif-generator)
