@@ -1,0 +1,1 @@
+Collection & Item thumbnail specification
