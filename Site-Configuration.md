@@ -6,7 +6,7 @@
 | browseCollections  |  Map  |X| Contains `filter` and `values`. see [browseCollections](#browseCollections) |
 | contact  |  List  |X| see [contact](#contact) |
 | displayedAttributes  |  Map  | X | see [displayedAttributes](#displayedAttributes) |
-| groups  |  List  | X | see [SiteAdmin Groups](#siteAdmin) |
+| groups  |  List  | X | see [SiteAdmin Groups](SiteAdmin) |
 | homePage  |  Map  |X| see [homePage](#homePage) |
 | searchPage  |  Map  |X| see [searchPage](#searchPage) |
 | siteColor  |  String  || #c52a1d|
