@@ -40,7 +40,7 @@
 
 ## Groups / Permissions
 * [Admin](Admin)
-* [SiteAdmin](SiteAdmin)
+* [SiteAdmin Groups](SiteAdmin)
 * [Editor](Editor)
 * [General users](General-users)
 
