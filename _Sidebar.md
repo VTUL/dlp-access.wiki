@@ -5,9 +5,7 @@
 * [Getting started](https://github.com/VTUL/dlp-access#launching-the-app)
 * [S3 Buckets Lists](S3-buckets-list)
 
-## [Image Sizes](Image Sizes)
-* [Collection thumbnail](collection-pixel-dimensions)
-* Item thumbnail
+## [Image sizes](Image-sizes)
 
 ## [Customization](Customization)
 
