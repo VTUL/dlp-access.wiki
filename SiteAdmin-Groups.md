@@ -1,10 +1,10 @@
-Site administrator
+Repository administrator
 
-* Site admin user first creates an account at the repo.lib.vt.edu/siteAdmin page. 
-* Site admin user then makes a request to be added to the corresponding group through submitting a 4Help ticket. The specific repository should match up with the group as follows:
+* Repository administrator needs to first create a user account and login in to the application through the repo_site_address/siteAdmin page. 
+* Repository administrator then submits a 4Help ticket to make an "Add User to Group" request. In the request, please specify the name of the repository. The repository and group mapping is as follows:
   * IAWA -> iawaSiteAdmin
   * SWVA -> swvaSiteAdmin
-  * hokies -> hokiesAdmin
+  * hokies -> hokiesSiteAdmin
   * podcast -> podcastSiteAdmin
-* Site admin user has the ability to edit configurations for each of the individual repositories by accessing the site configuration pages. 
-* Site admin users belonging to the specific site admin group, e.g., iawaSiteAdmin group, can only access the site configuration pages of the corresponding repository site (e.g., IAWA). Permission to access other site configurations will be prohibited if users do not belong to the specific site admin group.
+* Repository administrator can customize the corresponding repository from many aspects (look and feel, search/browse/display as well as metadata modifications) by editing each of the site configuration pages.
+* Noted that repository administrators are only authorized to make changes on their own repositories. Permissions are not granted to access the configurations for other repositories.
