@@ -1,7 +1,7 @@
 NOTE: A GUI to customize these fields is currently in development but, for now, administrators must manually edit their "Site" records in DynamoDB. 
 
 ## Setting Redirect URL
-This is how you set the redirect url
+(in progress)
 
 
 
