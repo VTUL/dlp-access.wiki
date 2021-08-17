@@ -1,5 +1,20 @@
 ## Setting Redirect URL
-(in progress)
+The redirect url allows administrators to add a base url to which an item's persistent identifier (ark, doi) can be appended to provide a consistent, unchanging link to the resource, to be used in citations.
+
+In order to set the redirect url:
+* Visit your repository's administration page: `/siteAdmin`
+* Make sure that you are on the "General Site Config" tab and click the "Edit" radio button.
+* Enter your base url in the "Redirection URL" field
+* Click the "Update site" button at the bottom of the form.
+
+The url that you enter will be saved in the siteOptions object of the Site table in DynamoDB.
+
+### Example
+```
+  "siteOptions": {
+    "redirectURL": "http://idn.lib.vt.edu"
+  },
+```
 
 
 ## Configuring Required Fields
@@ -9,9 +24,10 @@ In the `SiteOptions` section of your DynamoDB `Site` record a `requiredAttribute
 
 
 ### Example
-This example shows a `siteOptions` configuration that makes the `identifier`, `thumbnail_path` and `title` fields required for the "archive" data type and the `identifier` and `title` fields required for the "collection" data type.
+This example shows a `siteOptions` configuration that makes the `identifier`, `thumbnail_path` and `title` fields required for the "archive" data type and the `identifier` and `title` fields required for the "collection" data type. These specifications are contained in the `requiredAttributes` object.
 ```
   "siteOptions": {
+    "redirectURL": "http://idn.lib.vt.edu",
     "requiredAttributes": {
       "archive": [
         "identifier",
