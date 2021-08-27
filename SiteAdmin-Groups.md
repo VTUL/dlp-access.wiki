@@ -2,10 +2,12 @@ Repository administrator belongs to the corresponding siteAdmin group
 
 * Repository administrator needs to first create a user account and login in to the application through the repo_site_address/siteAdmin page. 
 * Repository administrator then submits a 4Help ticket to make an "Add User to Group" request. In the request, please specify the name of the repository. The repository and group mapping is as follows:
+  * <siteid> -> siteid
   * IAWA -> IAWA
   * SWVA -> SWVA
   * hokies -> hokies
   * podcast -> podcasts
+  * federated -> federated
 
   The old <siteid>SiteAdmin is deprecated and will be deleted soon. 
 
