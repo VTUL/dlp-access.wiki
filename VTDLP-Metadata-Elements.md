@@ -1,4 +1,4 @@
-This is an overview of the GeoBlacklight Metadata Elements, Version 1.0.
+This is an overview of the VTDLP Metadata Elements, Version 1.0.
 ## Brief
 
 | Label 						| uri| Required|Recommended|
