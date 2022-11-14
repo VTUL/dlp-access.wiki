@@ -13,7 +13,7 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 |  	| `explicit`|Boolean||
 |  	| `extent`|String||
 | [Format](#format) 	| `format`|String|X|
-| [Identifier](#identifier)	| `identifier`|String|X|
+| [Identifier](#identifier)	| `identifier`|String||X|
 | [Language](#language)		| `language`|String|X|
 | Location		| `location`|String|X|
 | Medium                | `medium`|String|X|
