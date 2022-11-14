@@ -29,7 +29,6 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | [Subject](#subject)		| `subject`|String|X|
 | Tags		| `tags`|String|X|
 | [Title](#title)		| `title`|String||X|
-| [Type](#type)			| `dc_type`|||
 | Visibility	| `visibility`|Boolean||
 
 
