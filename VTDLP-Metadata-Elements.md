@@ -1,25 +1,36 @@
 This is an overview of the VTDLP Metadata Elements, Version 1.0.
 ## Brief
 
-| Label 						| uri| Required|Recommended|
-|-------------------						|-----------------------|:----------:|:------:|
-| [Identifier](#identifier)					| `dc_identifier`|X|
-| [Rights](#rights)							| `dc_rights`|X|
-| [Title](#title)							| `dc_title`|X|
-| [Provenance](#provenance)					| `dct_provenance`|X|
-| [Creator](#creator)						| `dc_creator`||X|
-| [Description](#description)				| `dc_description`||X|
-| [Format](#format)							| `dc_format`||X|
-| [Language](#language)						| `dc_language`|||
-| [Publisher](#publisher)					| `dc_publisher`|||
-| [Source](#source)							| `dc_source`|||
-| [Subject](#subject)						| `dc_subject`||X|
-| [Type](#type)								| `dc_type`|||
-| [Is Part Of](#is-part-of)					| `dct_isPartOf`|||
-| [Date Issued](#date-issued)				| `dct_issued`|||
-| [References](#references)					| `dct_references`||X|
-| [Spatial Coverage](#spatial-coverage)		| `dct_spatial`||X|
-| [Temporal Coverage](#temporal-coverage)	| `dct_temporal`|||
+| Default Label 		| Metadata Header| Value| Multi-valued| Required|
+|-------------------		|-----------------------|:----------:|:------:|:------:|
+| Citation	                | `bibliographic_citation`|String|
+| Circa	                        | `circa`|String|
+| Contributor           	| `contributor`|String|X|
+| [Creator](#creator)	                | `creator`|String|X|
+| [Description](#description)	| `description`|String|X|
+|  	| `display_date`|String||
+|  	| `end_date`|String||
+|  	| `explicit`|Boolean||
+|  	| `extent`|String||
+| [Format](#format) 	| `format`|String|X|
+| [Identifier](#identifier)	| `identifier`|String|X|
+| [Language](#language)		| `language`|String|X|
+| Location		| `location`|String|X|
+| Medium                | `medium`|String|X|
+| [Provenance](#provenance)	| `provenance`|String|X|
+| [Reference](#references)	| `reference`|String|X|
+| Related URL	| `related_url`|String|X|
+| Repository	| `repository`|String|X|
+| Repository Type	| `repository_type`|String|X|
+| Rights Holder	| `rights_holder`|String||
+| Rights Statement	| `rights_statement`|String||
+| [Source](#source)		| `source`|String|X|
+| Start Date		| `start_date`|String||
+| [Subject](#subject)		| `subject`|String|X|
+| Tags		| `tags`|String|X|
+| [Title](#title)		| `title`|String||X|
+| [Type](#type)			| `dc_type`|||
+| Visibility	| `visibility`|Boolean||
 
 
 ## Details
@@ -36,20 +47,6 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | Element Set					| Dublin Core Metadata Element Set|
 | Example						| "http://purl.stanford.edu/vr593vj7147"|
 | Commentary |This field is required, but it is not displayed in the interface.|
-
-
-### Rights
-| Label							| Rights|
-|:------------------------------|:---------------------------------------------------------|
-| uri							| `dc_rights`|
-| Required						| yes|
-| Type							| string|
-| Description					| Signals access in the geoportal and is indicated by a padlock icon. Users need to sign in to download restricted items|
-| Entry Guidelines				| Choose either Public or Restricted|
-| Controlled Vocabulary			| "Public" or "Restricted"|
-| Element Set					| Dublin Core Metadata Element Set|
-| Example						| "Public"|
-| Commentary |This field can be set to "Public", which allows users to view and download an item, or "Restricted", which requires a user to log in to an authentication service. If there are additional licenses or rights associated with a resource, administrators will have to create a custom field in the local Solr schema.|
 
 ### Title
 | Label							| Title|
