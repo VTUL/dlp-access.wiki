@@ -1,5 +1,5 @@
 This is an overview of the VTDLP Metadata Elements, Version 1.0.
-## Brief
+## Item Metadata
 
 | Default Label 		| Metadata Header| Value| Multi-valued| Required|
 |-------------------		|-----------------------|:----------:|:------:|:------:|
