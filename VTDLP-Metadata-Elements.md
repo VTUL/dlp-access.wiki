@@ -1,36 +1,71 @@
 This is an overview of the VTDLP Metadata Elements, Version 1.0.
-## Item Metadata
+## Items: Descriptive Metadata
 
-| Default Label 		| Metadata Header| Value| Multi-valued| Required|
+| Metadata Header   | Default Label 		| Value| Multi-valued| Required|
+|-------------------|-----------------------|:----------:|:------:|:------:|
+| `belongs_to`|Belongs to|String|X|
+| `bibliographic_citation| Bibliographic citation|String|
+| `circa`| Circa|String|
+| `contributor`| Contributor|String|X|
+| `creator`| [Creator](#creator)|String|X|
+| `description`| [Description](#description)| `description`|String|X|
+| `display_date`|  	|String||
+| `end_date`|  	|String||
+| `explicit`|  	|Boolean||
+| `extent`|  	|String||
+| `format`|[Format](#format)|String|X|
+| `identifier`| [Identifier](#identifier)|String||X|
+| `language`| [Language](#language)|String|X|
+| `location`| Location|String|X|
+| `medium`| Medium |String|X|
+| `provenance| [Provenance](#provenance)|String|X|
+| `reference`| [References](#references)|String|X|
+| `related_url`| Related URL|String|X|
+| `repository`| Repository|String|X|
+| `repository_type`| Repository Type|String|X|
+| `resource_type`| Type	|String|X|
+| `rights_holder`| Rights Holder|String||
+| `rights_statement`| Rights|String||
+| `source`| [Source](#source)|String|X|
+| `start_date`| Date|String||
+| `subject`| [Subject](#subject)|String|X|
+| `tags`| Tags|String|X|
+| `title`| [Title](#title)|String||X|
+| `visibility` | Visibility|Boolean||
+
+## Items: System Metadata
+| Metadata Header		| Default Label | Value| Multi-valued| Required|
 |-------------------		|-----------------------|:----------:|:------:|:------:|
-| Citation	                | `bibliographic_citation`|String|
-| Circa	                        | `circa`|String|
-| Contributor           	| `contributor`|String|X|
-| [Creator](#creator)	                | `creator`|String|X|
-| [Description](#description)	| `description`|String|X|
-|  	| `display_date`|String||
-|  	| `end_date`|String||
-|  	| `explicit`|Boolean||
-|  	| `extent`|String||
-| [Format](#format) 	| `format`|String|X|
-| [Identifier](#identifier)	| `identifier`|String||X|
-| [Language](#language)		| `language`|String|X|
-| Location		| `location`|String|X|
-| Medium                | `medium`|String|X|
-| [Provenance](#provenance)	| `provenance`|String|X|
-| [Reference](#references)	| `reference`|String|X|
-| Related URL	| `related_url`|String|X|
-| Repository	| `repository`|String|X|
-| Repository Type	| `repository_type`|String|X|
-| Rights Holder	| `rights_holder`|String||
-| Rights Statement	| `rights_statement`|String||
-| [Source](#source)		| `source`|String|X|
-| Start Date		| `start_date`|String||
-| [Subject](#subject)		| `subject`|String|X|
-| Tags		| `tags`|String|X|
-| [Title](#title)		| `title`|String||X|
-| Visibility	| `visibility`|Boolean||
+| `custom_key`	                | Permanent Link|String||X|
 
+## Collections: Descriptive Metadata
+| Metadata Header   | Default Label 		| Value| Multi-valued| Required|
+|-------------------|-----------------------|:----------:|:------:|:------:|
+| `belongs_to`|Belongs to|String|X|
+| `bibliographic_citation| Bibliographic citation|String|
+| `circa`| Circa|String|
+| `contributor`| Contributor|String|X|
+| `creator`| [Creator](#creator)|String|X|
+| `description`| [Description](#description)| `description`|String|X|
+| `display_date`|  	|String||
+| `end_date`|  	|String||
+| `explicit_content`|  	|Boolean||
+| `identifier`| [Identifier](#identifier)|String||X|
+| `language`| [Language](#language)|String|X|
+| `location`| Location|String|X|
+| `medium`| Medium |String|X|
+| `provenance| [Provenance](#provenance)|String|X|
+| `related_url`| Related URL|String|X|
+| `rights_holder`| Rights Holder|String||
+| `rights_statement`| Rights|String||
+| `source`| [Source](#source)|String|X|
+| `start_date`| Date|String||
+| `subject`| [Subject](#subject)|String|X|
+| `tags`| Tags|String|X|
+| `title`| [Title](#title)|String||X|
+| `visibility` | Visibility|Boolean||
+
+## Collections: System Metadata
 
 ## Details
 
