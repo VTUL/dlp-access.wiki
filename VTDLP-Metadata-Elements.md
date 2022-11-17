@@ -8,7 +8,7 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | `circa`| Circa|String|
 | `contributor`| Contributor|String|X|
 | `creator`| [Creator](#creator)|String|X|
-| `description`| [Description](#description)| `description`|String|X|
+| `description`| [Description](#description)|String|X|
 | `display_date`|  	|String||
 | `end_date`|  	|String||
 | `explicit`|  	|Boolean||
