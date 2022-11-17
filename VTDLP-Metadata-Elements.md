@@ -4,7 +4,7 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | Metadata Header   | Default Label 		| Value| Multi-valued| Required|
 |-------------------|-----------------------|:----------:|:------:|:------:|
 | `belongs_to`|Belongs to|String|X|
-| `bibliographic_citation| Bibliographic citation|String|
+| `bibliographic_citation`| Bibliographic citation|String|
 | `circa`| Circa|String|
 | `contributor`| Contributor|String|X|
 | `creator`| [Creator](#creator)|String|X|
@@ -18,7 +18,7 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | `language`| [Language](#language)|String|X|
 | `location`| Location|String|X|
 | `medium`| Medium |String|X|
-| `provenance| [Provenance](#provenance)|String|X|
+| `provenance`| [Provenance](#provenance)|String|X|
 | `reference`| [References](#references)|String|X|
 | `related_url`| Related URL|String|X|
 | `repository`| Repository|String|X|
@@ -42,11 +42,11 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | Metadata Header   | Default Label 		| Value| Multi-valued| Required|
 |-------------------|-----------------------|:----------:|:------:|:------:|
 | `belongs_to`|Belongs to|String|X|
-| `bibliographic_citation| Bibliographic citation|String|
+| `bibliographic_citation`| Bibliographic citation|String|
 | `circa`| Circa|String|
 | `contributor`| Contributor|String|X|
 | `creator`| [Creator](#creator)|String|X|
-| `description`| [Description](#description)| `description`|String|X|
+| `description`| [Description](#description)|String|X|
 | `display_date`|  	|String||
 | `end_date`|  	|String||
 | `explicit_content`|  	|Boolean||
@@ -54,7 +54,7 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | `language`| [Language](#language)|String|X|
 | `location`| Location|String|X|
 | `medium`| Medium |String|X|
-| `provenance| [Provenance](#provenance)|String|X|
+| `provenance`| [Provenance](#provenance)|String|X|
 | `related_url`| Related URL|String|X|
 | `rights_holder`| Rights Holder|String||
 | `rights_statement`| Rights|String||
