@@ -1,37 +1,37 @@
 This is an overview of the VTDLP Metadata Elements, Version 1.0.
 ## Items: Descriptive Metadata
 
-| Metadata Header   | Default Label         | Value      | Multi-valued| Required| Commentary|
+| Metadata Header   | dcterm Header      | Value      | Multi-valued| Required| Commentary|
 |-------------------|-----------------------|:----------:|:------:|:------:|:------:|
-| `belongs_to`|Belongs to|String|X||||
-| `bibliographic_citation`| Bibliographic citation|String|
-| `circa`| Circa|String|
-| `contributor`| Contributor|String|X|
-| `creator`| [Creator](#creator)|String|X|
-| `description`| [Description](#description)|String|X|
-| `display_date`|  	|String||
-| `end_date`|  	|String||
-| `explicit`|  	|Boolean||
-| `extent`|  	|String||
-| `format`|[Format](#format)|String|X|
-| `identifier`| [Identifier](#identifier)|String||X|
-| `language`| [Language](#language)|String|X|
-| `location`| Location|String|X|
-| `medium`| Medium |String|X|
-| `provenance`| [Provenance](#provenance)|String|X|
-| `reference`| [References](#references)|String|X|
-| `related_url`| Related URL|String|X|
-| `repository`| Repository|String|X|
-| `repository_type`| Repository Type|String|X|
-| `resource_type`| Type	|String|X|
-| `rights_holder`| Rights Holder|String||
-| `rights_statement`| Rights|String||
-| `source`| [Source](#source)|String|X|
-| `start_date`| Date|String||
-| `subject`| [Subject](#subject)|String|X|
-| `tags`| Tags|String|X|
-| `title`| [Title](#title)|String||X|
-| `visibility` ||Boolean|||Not displayed|
+| `belongs_to`|dcterms.isPartOf|String|X||||
+| `bibliographic_citation`| dcterms.bibliographicCitation|String|
+| `circa`| |String|
+| `contributor`| dcterms.contributor|String|X|
+| `creator`| dcterms.creator|String|X|
+| `description`| dcterms.description|String|X|
+| `display_date`||String||
+| `end_date`| dcterms.date|String||
+| `explicit`||Boolean||
+| `extent`|dcterms.extent|String||
+| `format`|dcterms.format|String|X|
+| `identifier`|dcterms.identifier|String||X|
+| `language`| dcterms.language|String|X|
+| `location`| dcterms.coverage|String|X|
+| `medium`| dcterms.medium|String|X|
+| `provenance`| dcterms.provenance|String|X|
+| `reference`| dcterms.references|String|X|
+| `related_url`| dcterms.relation|String|X|
+| `repository`||String|X|
+| `repository_type`||String|X|
+| `resource_type`| dcterms.type	|String|X|
+| `rights_holder`| dcterms.rightsHolder|String||
+| `rights_statement`| dcterms.rights|String||
+| `source`| dcterms.source|String|X|
+| `start_date`| dcterms.created|String||
+| `subject`| dcterms.subject|String|X|
+| `tags`||String|X|
+| `title`| dcterms.title|String||X|
+| `visibility`||Boolean|||Not displayed|
 
 ## Items: System Metadata
 | Metadata Header   | Default Label 		| Value| Multi-valued| Required|Commentary|
@@ -39,28 +39,28 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | `custom_key`	                | Permanent Link|String||X|
 
 ## Collections: Descriptive Metadata
-| Metadata Header   | Default Label 		| Value| Multi-valued| Required|Commentary|
+| Metadata Header   | dcterm Header 		| Value| Multi-valued| Required|Commentary|
 |-------------------|-----------------------|:----------:|:------:|:------:|:------:|
-| `belongs_to`|Belongs to|String|X|
-| `bibliographic_citation`| Bibliographic citation|String|
-| `circa`| Circa|String|
-| `creator`| [Creator](#creator)|String|X|
-| `description`| [Description](#description)|String|X|
-| `display_date`|  	|String||
-| `end_date`|  	|String||
-| `explicit_content`|  	|Boolean||
-| `identifier`| [Identifier](#identifier)|String||X|
-| `language`| [Language](#language)|String|X|
-| `location`| Location|String|X|
-| `provenance`| [Provenance](#provenance)|String|X|
-| `related_url`| Related URL|String|X|
-| `rights_holder`| Rights Holder|String||
-| `rights_statement`| Rights|String||
-| `source`| [Source](#source)|String|X|
-| `start_date`| Date|String||
-| `subject`| [Subject](#subject)|String|X|
-| `tags`| Tags|String|X|
-| `title`| [Title](#title)|String||X|
+| `belongs_to`|dcterms.isPartOf|String|X|
+| `bibliographic_citation`| dcterms.bibliographicCitation|String|
+| `circa`| |String|
+| `creator`| dcterms.creator|String|X|
+| `description`| dcterms.description|String|X|
+| `display_date`| |String||
+| `end_date`| dcterms.date|String||
+| `explicit_content`| |Boolean||
+| `identifier`| dcterms.identifier|String||X|
+| `language`| dcterms.language|String|X|
+| `location`| dcterms.coverage|String|X|
+| `provenance`| dcterms.provenance|String|X|
+| `related_url`| dcterms.relation|String|X|
+| `rights_holder`| dcterms.rightsHolder|String||
+| `rights_statement`| dcterms.rights|String||
+| `source`| dcterms.source|String|X|
+| `start_date`| dcterms.created|String||
+| `subject`| dcterms.subject|String|X|
+| `tags`| |String|X|
+| `title`| dcterms.title|String||X|
 | `visibility` ||Boolean|||Not displayed|
 
 ## Collections: System Metadata
