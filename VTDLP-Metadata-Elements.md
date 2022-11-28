@@ -1,9 +1,9 @@
 This is an overview of the VTDLP Metadata Elements, Version 1.0.
 ## Items: Descriptive Metadata
 
-| Metadata Header   | Default Label 		| Value| Multi-valued| Required|Controlled Vocabulary|Commentary|
-|-------------------|-----------------------|:----------:|:------:|:------:||:------:||:------:|
-| `belongs_to`|Belongs to|String|X|
+| Metadata Header   | Default Label         | Value      | Multi-valued| Required| Commentary|
+|-------------------|-----------------------|:----------:|:------:|:------:|:------:|
+| `belongs_to`|Belongs to|String|X||||
 | `bibliographic_citation`| Bibliographic citation|String|
 | `circa`| Circa|String|
 | `contributor`| Contributor|String|X|
@@ -34,13 +34,13 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | `visibility` ||Boolean|||Not displayed|
 
 ## Items: System Metadata
-| Metadata Header   | Default Label 		| Value| Multi-valued| Required|Controlled Vocabulary|Commentary|
-|-------------------|-----------------------|:----------:|:------:|:------:||:------:||:------:|
+| Metadata Header   | Default Label 		| Value| Multi-valued| Required|Commentary|
+|-------------------|-----------------------|:----------:|:------:|:------:|:------:|
 | `custom_key`	                | Permanent Link|String||X|
 
 ## Collections: Descriptive Metadata
-| Metadata Header   | Default Label 		| Value| Multi-valued| Required|Controlled Vocabulary|Commentary|
-|-------------------|-----------------------|:----------:|:------:|:------:||:------:||:------:|
+| Metadata Header   | Default Label 		| Value| Multi-valued| Required|Commentary|
+|-------------------|-----------------------|:----------:|:------:|:------:|:------:|
 | `belongs_to`|Belongs to|String|X|
 | `bibliographic_citation`| Bibliographic citation|String|
 | `circa`| Circa|String|
@@ -61,10 +61,10 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | `subject`| [Subject](#subject)|String|X|
 | `tags`| Tags|String|X|
 | `title`| [Title](#title)|String||X|
-| `visibility` | (Not displayed)|Boolean||
+| `visibility` ||Boolean|||Not displayed|
 
 ## Collections: System Metadata
-| Metadata Header   | Default Label 		| Value| Multi-valued| Required|Controlled Vocabulary|Commentary|
-|-------------------|-----------------------|:----------:|:------:|:------:||:------:||:------:|
+| Metadata Header   | Default Label 		| Value| Multi-valued| Required|Commentary|
+|-------------------|-----------------------|:----------:|:------:|:------:|:------:|
 | `custom_key`	                | Permanent Link|String||X|
-| |Size|||||Value is auto-generated|
+| |Size||||Value is auto-generated|
