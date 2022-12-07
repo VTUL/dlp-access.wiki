@@ -33,10 +33,11 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | `title`| dcterms.title|String||X|
 | `visibility`||Boolean|||Not displayed|
 
-## Items: System Metadata
-| Metadata Header   | Default Label 		| Value| Multi-valued| Required|Commentary|
-|-------------------|-----------------------|:----------:|:------:|:------:|:------:|
-| `custom_key`	                | Permanent Link|String||X|
+<!-- ## Items: System Metadata
+| Metadata Header   |Publicly visible|Commentary|
+|-------------------|:----------:|:------:|
+| `custom_key`|X|Suggested label is "Permanent Link"|
+-->
 
 ## Collections: Descriptive Metadata
 | Metadata Header   | dcterm Header 		| Value| Multi-valued| Required|Commentary|
@@ -63,8 +64,10 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | `title`| dcterms.title|String||X|
 | `visibility` ||Boolean|||Not displayed|
 
-## Collections: System Metadata
-| Metadata Header   | Default Label 		| Value| Multi-valued| Required|Commentary|
-|-------------------|-----------------------|:----------:|:------:|:------:|:------:|
-| `custom_key`	                | Permanent Link|String||X|
-| |Size||||Value is auto-generated|
+<!-- ## Collections: System Metadata
+| Metadata Header   |Publicly visible|Commentary|
+|-------------------|:----------:|:------:|
+| `collection_category`||Value is set automatically during ingest|
+| `custom_key`|X|Suggested label is "Permanent Link"|
+|(not in schema)|X|Collection size is auto-generated|
+-->
