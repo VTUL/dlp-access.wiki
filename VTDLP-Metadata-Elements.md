@@ -5,7 +5,7 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 |-------------------|-----------------------|:----------:|:------:|:------:|:------:|
 | `belongs_to`|dcterms.isPartOf|String|X||||
 | `bibliographic_citation`| dcterms.bibliographicCitation|String|
-| `circa`| |String|
+| `circa`| |String|||Enter "yes" to prepend "Circa" to the display_date and start_date values when displayed on the public site| 
 | `contributor`| dcterms.contributor|String|X|
 | `creator`| dcterms.creator|String|X|
 | `description`| dcterms.description|String|X|
