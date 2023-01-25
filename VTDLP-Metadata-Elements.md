@@ -14,7 +14,7 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | [`created`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/created)|dcterms.created|String|X||Date of creation of the resource.|
 | [`creator`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/creator)|dcterms.creator|String|X||An entity responsible for making the resource.|
 | [`date`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/date)|dcterms.date|String|X||A point or period of time associated with an event in the lifecycle of the resource.|
-| [`description`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/description)| dcterms.description|String|X||A free-text account of the resource.|
+| [`description`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/description)| dcterms.description|String|X||A free-text account of the resource. Links and formatting can be included by using HTML tags.|
 | `display_date`||String|||A date to display in the site. Can be in any format.|
 | `end_date`||String|||If the item has a date range, then also include an end date for the range in this field. Format it the same way as start_date using yyyy/mm/dd|
 | `explicit`||Boolean|||Indicates whether this item contains explicit content|
@@ -60,7 +60,7 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | [`bibliographic_citation`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/bibliographicCitation)| dcterms.bibliographicCitation|String|||A bibliographic reference for the resource.|
 | `circa`| |String|||Enter "yes" to prepend "Circa" to the display_date on the public site|
 | [`creator`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/creator)|dcterms.creator|String|X||An entity responsible for making the resource.|
-| [`description`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/description)| dcterms.description|String|X||A free-text account of the resource.|
+| [`description`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/description)| dcterms.description|String|X||A free-text account of the resource. Links and formatting can be included by using HTML tags.|
 | `display_date`||String|||A date to display in the site. Can be in any format.|
 | `end_date`||String|||If the collection has a date range, then also include an end date for the range in this field. Format it the same way as start_date using yyyy/mm/dd|
 | `explicit_content`||Boolean|||Indicates whether the collection contains items with explicit content|
