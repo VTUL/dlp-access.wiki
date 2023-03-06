@@ -35,7 +35,7 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | [`publisher`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/publisher)|dcterms.publisher|String|X||An entity responsible for making the resource available.|
 | [`reference`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/references)| dcterms.references|String|X||A related resource that is referenced, cited, or otherwise pointed to by the described resource.|
 | [`related_url`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/relation)| dcterms.relation|String|X||A related resource.<br> This element will accept rich text formatted with HTML tags.|
-| `repository`||String|X|
+| [`repository`](https://www.loc.gov/standards/vracore/)||String|X||An administrative body or a building that houses or displays a cultural work. May not necessarily be the same as the location of the owner of the work or collection.|
 | [`resource_type`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/type)| dcterms.type	|String|X||The nature or genre of the resource.|
 | [`rights_holder`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/rightsHolder)| dcterms.rightsHolder|String|||A person or organization owning or managing rights over the resource.|
 | [`rights_statement`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/rights)| dcterms.rights|String|||Information about rights held in and over the resource.<br> This element will accept rich text formatted with HTML tags.|
