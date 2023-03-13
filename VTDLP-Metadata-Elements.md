@@ -6,8 +6,7 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | [`alternative`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/alternative)|dcterms.alternative|String|X||An alternative name for the resource.|
 | [`basis_of_record`](https://dwc.tdwg.org/terms/#dwc:basisOfRecord)||String|X||The specific nature of the data record.|
 | [`belongs_to`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/isPartOf)|dcterms.isPartOf|String|X||A related resource in which the described resource is physically or logically included.|
-| [`bibliographic_citation`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/bibliographicCitation)| dcterms.bibliographicCitation|String|||A bibliographic reference for the resource.|
-| `circa`| |String|||Enter "yes" to prepend "Circa" to the display_date on the site|
+| [`bibliographic_citation`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/bibliographicCitation)| dcterms.bibliographicCitation|String|X||A bibliographic reference for the resource.|
 | [`conforms_to`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/conformsTo)|dcterms.conformsTo|String|X||An established standard to which the described resource conforms.|
 | [`contributor`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/contributor)| dcterms.contributor|String|X||An entity responsible for making contributions to the resource.|
 | [`coverage`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/coverage)|dcterms.coverage|String|X||The spatial or temporal topic of the resource, spatial applicability of the resource, or jurisdiction under which the resource is relevant.|
@@ -15,10 +14,10 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | [`creator`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/creator)|dcterms.creator|String|X||An entity responsible for making the resource.|
 | [`date`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/date)|dcterms.date|String|X||A point or period of time associated with an event in the lifecycle of the resource.|
 | [`description`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/description)| dcterms.description|String|X||A free-text account of the resource.<br> This element will accept rich text formatted with HTML tags.|
-| `display_date`||String|||A date to display in the site. Can be in any format.|
+| `display_date`||String|X||A date to display in the site. Can be in any format.|
 | `end_date`||String|||If the item has a date range, then also include an end date for the range in this field. Format it the same way as start_date using yyyy/mm/dd|
 | `explicit`||Boolean|||Indicates whether this item contains explicit content|
-| [`extent`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/extent)|dcterms.extent|String|||The size or duration of the resource. Recommended practice is to specify the file size in megabytes and duration in ISO 8601 format.|
+| [`extent`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/extent)|dcterms.extent|String|X||The size or duration of the resource. Recommended practice is to specify the file size in megabytes and duration in ISO 8601 format.|
 | [`format`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/format)|dcterms.format|String|X||The file format, physical medium, or dimensions of the resource.
 | [`has_format`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/hasFormat)|dcterms.hasFormat|String|X||A related resource that is substantially the same as the pre-existing described resource, but in another format.
 | [`has_part`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/hasPart)|dcterms.hasPart|String|X||A related resource that is included either physically or logically in the described resource.
@@ -37,8 +36,8 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | [`related_url`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/relation)| dcterms.relation|String|X||A related resource.<br> This element will accept rich text formatted with HTML tags.|
 | [`repository`](https://www.loc.gov/standards/vracore/)||String|X||An administrative body or a building that houses or displays a cultural work. May not necessarily be the same as the location of the owner of the work or collection.|
 | [`resource_type`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/type)| dcterms.type	|String|X||The nature or genre of the resource.|
-| [`rights_holder`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/rightsHolder)| dcterms.rightsHolder|String|||A person or organization owning or managing rights over the resource.|
-| [`rights_statement`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/rights)| dcterms.rights|String|||Information about rights held in and over the resource.<br> This element will accept rich text formatted with HTML tags.|
+| [`rights_holder`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/rightsHolder)| dcterms.rightsHolder|String|X||A person or organization owning or managing rights over the resource.|
+| [`rights_statement`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/rights)| dcterms.rights|String|X||Information about rights held in and over the resource.<br> This element will accept rich text formatted with HTML tags.|
 | [`source`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/source)| dcterms.source|String|X||A related resource from which the described resource is derived.<br> This element will accept rich text formatted with HTML tags.|
 | `start_date`||String|||This date must be formatted as yyyy/mm/dd. This date is not displayed in the site but is used for sorting and filtering.|
 | [`subject`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/subject)| dcterms.subject|String|X||A topic of the resource.|
@@ -56,22 +55,21 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 ## Collections: Descriptive Metadata
 | Metadata Header   | dcterm Header 		| Value| Multi-valued| Required|Commentary|
 |-------------------|-----------------------|:----------:|:------:|:------:|:------:|
-| [`belongs_to`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/isPartOf)|dcterms.isPartOf|String|X||A related resource in which the described resource is physically or logically included.|
-| [`bibliographic_citation`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/bibliographicCitation)| dcterms.bibliographicCitation|String|||A bibliographic reference for the resource.|
-| `circa`| |String|||Enter "yes" to prepend "Circa" to the display_date on the public site|
+| [`bibliographic_citation`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/bibliographicCitation)| dcterms.bibliographicCitation|String|X||A bibliographic reference for the resource.|
 | [`creator`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/creator)|dcterms.creator|String|X||An entity responsible for making the resource.|
 | [`description`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/description)| dcterms.description|String|X||A free-text account of the resource.<br> This element will accept rich text formatted with HTML tags.|
-| `display_date`||String|||A date to display in the site. Can be in any format.|
+| `display_date`||String|X||A date to display in the site. Can be in any format.|
 | `end_date`||String|||If the collection has a date range, then also include an end date for the range in this field. Format it the same way as start_date using yyyy/mm/dd|
 | `explicit_content`||Boolean|||Indicates whether the collection contains items with explicit content|
 | [`identifier`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/identifier)|dcterms.identifier|String||X|An unambiguous reference to the resource within a given context. This field is not system generated, but is instead supplied as part of the metadata.|
+| [`is_part_of`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/isPartOf)|dcterms.isPartOf|String|X||A related resource in which the described resource is physically or logically included.|
 | [`language`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/language)| dcterms.language|String|X||A language of the resource.|
-| [`location`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/spatial)|dcterms.spatial|String|X||Spatial characteristics of the resource.|
 | [`provenance`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/provenance)| dcterms.provenance|String|X||A statement of any changes in ownership and custody of the resource since its creation that are significant for its authenticity, integrity, and interpretation.|
-| [`related_url`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/relation)| dcterms.relation|String|X||A related resource.<br> This element will accept rich text formatted with HTML tags.|
-| [`rights_holder`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/rightsHolder)| dcterms.rightsHolder|String|||A person or organization owning or managing rights over the resource.|
-| [`rights_statement`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/rights)| dcterms.rights|String|||Information about rights held in and over the resource.<br>This element will accept rich text formatted with HTML tags.|
+| [`relation`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/relation)| dcterms.relation|String|X||A related resource.<br> This element will accept rich text formatted with HTML tags.|
+| [`rights_holder`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/rightsHolder)| dcterms.rightsHolder|String|X||A person or organization owning or managing rights over the resource.|
+| [`rights`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/rights)| dcterms.rights|String|X||Information about rights held in and over the resource.<br>This element will accept rich text formatted with HTML tags.|
 | [`source`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/source)| dcterms.source|String|X||A related resource from which the described resource is derived.<br>This element will accept rich text formatted with HTML tags.|
+| [`spatial`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/spatial)|dcterms.spatial|String|X||Spatial characteristics of the resource.|
 | `start_date`||String|||This date must be formatted as yyyy/mm/dd. This date is not displayed in the site but is used for sorting and filtering.|
 | [`subject`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/subject)| dcterms.subject|String|X||A topic of the resource.|
 | [`title`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/title)| dcterms.title|String||X|A name given to the resource.|
