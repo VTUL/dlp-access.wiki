@@ -9,6 +9,7 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | [`conforms_to`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/conformsTo)|dcterms.conformsTo|String|X||An established standard to which the described resource conforms.|
 | [`contributor`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/contributor)| dcterms.contributor|String|X||An entity responsible for making contributions to the resource.|
 | [`coverage`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/coverage)|dcterms.coverage|String|X||The spatial or temporal topic of the resource, spatial applicability of the resource, or jurisdiction under which the resource is relevant.|
+| `create_date`||String|||Date that a podcast is published to the DLP|
 | [`created`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/created)|dcterms.created|String|X||Date of creation of the resource.|
 | [`creator`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/creator)|dcterms.creator|String|X||An entity responsible for making the resource.|
 | [`date`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/date)|dcterms.date|String|X||A point or period of time associated with an event in the lifecycle of the resource.|
@@ -56,6 +57,7 @@ This is an overview of the VTDLP Metadata Elements, Version 1.0.
 | Metadata Header   | dcterm Header 		| Value| Multi-valued| Required|Commentary|
 |-------------------|-----------------------|:----------:|:------:|:------:|:------:|
 | [`bibliographic_citation`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/bibliographicCitation)| dcterms.bibliographicCitation|String|X||A bibliographic reference for the resource.|
+| `create_date`||String|||Date that a podcast is published to the DLP|
 | [`creator`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/creator)|dcterms.creator|String|X||An entity responsible for making the resource.|
 | [`description`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#http://purl.org/dc/terms/description)| dcterms.description|String|X||A free-text account of the resource.<br> This element will accept rich text formatted with HTML tags.|
 | `display_date`||String|X||A date to display in the site. Can be in any format.|
