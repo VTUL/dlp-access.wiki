@@ -1,8 +1,8 @@
 ## Library Homepage
 ### Title
-The title is displayed over the cover image.  It should probably be no longer than 40 characters.  See the Cover Image section to see title examples.
+The title is displayed over the cover image.  It should probably be no longer than 40 characters.  See the Cover Image section for title examples.
 ### Cover Image
-This is a mandatory element. The cover image creates a visually engaging homepage, immediately highlights the content of the collection, and individualizes the homepages for each digital library. The file size must be less than 600 KB to allow quick page loading.  Compressed JPEGs work well. Images will need to fit an 1110px x 450px space. Images with different dimensions will automatically be zoomed in and cropped. The image could be an item from the digital library, a solid color, or a custom graphic. Please keep in mind that the image will be automatically darkened so that the title of the digital library will be readable as an overlay of the image. 
+This is a mandatory element. The cover image creates a visually engaging homepage, immediately highlights the content of the collection, and individualizes the homepages for each digital library. The file size must be less than 600 KB to allow quick page loading.  Compressed JPEGs work well. Images will need to fit an 1110px x 450px space. Images with different dimensions will automatically be zoomed in and cropped. The image could be an item from the digital library, a solid color, or a custom graphic. Please keep in mind that the image will be automatically darkened so that the title of the digital library will be readable as an overlay on top of the image. 
 
 Images must conform to the [Image sizes](https://github.com/VTUL/dlp-access/wiki/Image-sizes) guidelines. 
 
@@ -15,8 +15,13 @@ Examples:
 ![Example of cover image](images/swvaHome2_crop.png)
 ![Example of solid color cover image](images/swvaHome3_crop.png)
 
+Additional customization:
+* font options: Crimson (default), Acherus, Gineso
+* font size
+* text style: Uppercase (default), lowercase, none
+
 ### Homepage statement
-The statement is a mandatory element and is intended to provide a brief introduction to the collection on the homepage. An optional heading can appear above the statement. If no heading is provided, then only the statement will appear.
+The statement is a mandatory element and is intended to provide a brief introduction to the digital library. An optional heading can appear above the statement. If no heading is provided, then only the statement will appear.
 
 Please provide:
 
@@ -64,6 +69,10 @@ Please provide:
 Example:
 ![Example of sponsors section](images/sponsors.png)
 
+Additional customization:
+* Background color: Maroon, orange, white, gray, light gray, teal, pink
+* Background style: Solid background, divider line
+
 ### Collection Highlights
 This optional section is used to highlight up to four categories of items within the collection. Categories consist of any group of items that can be obtained through a search of the collection using specific search terms and a search filter. For example, in the image provided below, the first category can be obtained by searching for "Travel sketches" with a filter of "type". The caption text for each block is configured separately from the search terms.
 
@@ -92,14 +101,14 @@ Examples:
 ## Ancillary Pages
 The DLP can host ancillary pages not central to digital collection access.  The general process is:
 
-1. Identify the pages and their titles that you'll need and communicate those to Digital Libraries
+1. Identify the pages and their titles that you'll need
 1. Create an HTML file with the desired content for each page (Alternatively, a page can be authored using the HTML editor in the administrative portal for the site)
-1. If providing an HTML file, please name the html files using the following guidelines: 1.) The filename should match the title of the page, 2.) It should be written in all lowercase, 3.) Use a dash ( - ) to separate words. For example, people.html, get-involved.html, digital-preservation.html.
+1. If providing an HTML file, please name the HTML files using the following guidelines: 1.) The filename should match the title of the page, 2.) It should be written in all lowercase, 3.) Use a dash ( - ) to separate words. For example, people.html, get-involved.html, digital-preservation.html.
 
 See this example of the [resulting DLP page](https://iawa.lib.vt.edu/about) from provided HTML. 
 
 ### Acceptable Ancillary Page Content
-Ancillary pages are intended for content that is closely related to the purpose of the Digital Library.  They should provide context about the Digital Library, policies, guidelines, exhibits, etc.  There are more appropriate platforms for staff pages, departmental pages, and the like, conversations about which are better directed to the [Web Strategy Committee](https://sites.google.com/vt.edu/vt-libraries-intranet/organizational-groups/web-strategy-committee).
+Ancillary pages are intended for content that is closely related to the purpose of the digital library.  They should provide context about the digital library, policies, guidelines, exhibits, etc.  There are more appropriate platforms for staff pages, departmental pages, and the like. Conversations about where to host such content can be directed to the [Web Strategy Committee](https://sites.google.com/vt.edu/vt-libraries-intranet/organizational-groups/web-strategy-committee).
 
 ### The following are the required ancillary pages:
 
@@ -116,7 +125,7 @@ This page displays information regarding the terms/permissions for usage of mate
 Please provide:
 
 * Text or HTML file
-* Link URL for download (optional)
+* Link URL for downloadable material (optional)
 
 #### Contact Information
 This information will appear in a sidebar on both the About and Permissions pages and lets users know how they can contact someone about the digital library. Multiple contacts can be included.
