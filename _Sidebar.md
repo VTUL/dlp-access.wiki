@@ -27,7 +27,7 @@
 * [Metadata in the DLP-access Application](Metadata-in-the-DLP-access-Application)
   * [Site configuration](site-configuration)
   * [Collection metadata](collection-metadata)
-  * [Archive metadata](archive-metadata)
+  * [Item metadata](item-metadata)
 * [GraphQL Format](GraphQL-format)
 * [Custom Metadata Fields in Use](Custom-Metadata-Fields-in-Use)
 
