@@ -48,10 +48,10 @@
 ### displayedAttributes
 | Field | Type |Required |  Example | 
 | ------------- | ------------- |  :----------:|------------- | 
-| archive | List |X| see [archive](#archive)	 | 
+| item | List |X| see [item](#item)	 | 
 | collection | List |X| see [collection](#collection)	 | 
 
-#### archive
+#### item
 | Field | Type |Required |  Example | 
 | ------------- | ------------- |  :----------:|------------- | 
 | field | List |X| identifier | 
