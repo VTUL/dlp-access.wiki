@@ -1,4 +1,4 @@
-This page is created as a guide for anyone within Library who wants to add content to Digital Library Preservation (DLP). This document helps users to fill out the collections metadata, as well as to use the rules for many of the columns.
+This document serves as a guide for Library staff who wish to add content to the Digital Library Preservation (DLP) platform. It provides instructions on completing the metadata for collections being submitted to DLP, as well as explanations of the rules and requirements for the various metadata fields. Please use this as a reference when preparing and submitting content to ensure it meets standards for inclusion in DLP.
 Instructions: 
 1.	Use the attached template spreadsheets to add metadata for collections to upload to the repository.
 ![image](https://github.com/VTUL/dlp-access/assets/146000585/79e1fa95-87b0-423d-9602-06a3ca6af68e)
