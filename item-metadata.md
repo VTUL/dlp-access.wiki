@@ -2,7 +2,7 @@ This document serves as a guide for Library staff who wish to add content to the
 Instructions: 
 1.	Use the attached template spreadsheets to add Items Metadata to upload to the repository.
 2.      Item Metadata Template
-![image](https://github.com/VTUL/dlp-access/assets/146000585/a571fbf0-6077-460e-8a8e-4e86e3fe9b18)
+        ![image](https://github.com/VTUL/dlp-access/assets/146000585/a571fbf0-6077-460e-8a8e-4e86e3fe9b18)
 3.	Replace example text with your own metadata. Add rows as needed.
 4.	Only "title" and "identifier" metadata fields are required. Add other fields as desired. 
 5.	Save files as .csv with naming convention such as  "items_metadata.csv"
