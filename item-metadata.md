@@ -1,4 +1,5 @@
 This document serves as a guide for Library staff who wish to add content to the Digital Library Preservation (DLP) system. It provides instructions on completing the metadata for collections being submitted to DLP, as well as explanations of the rules and requirements for the various metadata fields. Please use this as a reference when preparing and submitting content to ensure it meets standards for inclusion in DLP.
+ 
 Instructions: 
 1.	Use the attached template spreadsheets to add Items Metadata to upload to the repository.
 2.      Item Metadata Template
