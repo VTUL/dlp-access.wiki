@@ -11,7 +11,7 @@ Instructions:
 5.	Save files as .csv with naming convention such as  "items_metadata.csv"
 6.	Do not use whitespace in filenames. Use "-" or "_" instead.
 7.	Make "identifier" values unique by adding a namespace prefix and numbers/strings.
-8.	Format "start_date" as YYYY/MM/DD.
+8.	Format "start_date" as YYYY-MM-DD.
 9.	Most fields support multiple values. Use "||" without quotes to separate.
 10.	Refer to [wiki](https://github.com/VTUL/dlp-access/wiki/VTDLP-Metadata-Elements) for available metadata fields and usage notes.
 
