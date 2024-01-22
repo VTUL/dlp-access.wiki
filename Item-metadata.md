@@ -4,7 +4,7 @@ Instructions:
 1.	Use the attached template spreadsheets to add Items Metadata to upload to the repository.
 2.    Item Template
 
-        ![image](https://github.com/VTUL/dlp-access/assets/146000585/2f67bccf-45d6-4611-8a10-e9d607986ae1)
+        ![image](https://github.com/VTUL/dlp-access/blob/dev/docs/images/archive_template.png)
 
 3.	Replace example text with your own metadata. Add rows as needed.
 4.	Only "title" and "identifier" metadata fields are required. Add other fields as desired. 
